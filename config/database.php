@@ -5,7 +5,7 @@
 $host = 'localhost';
 $user = 'root';
 $pass = '';
-$db   = 'student_grade';
+$db   = 'student_system';
 
 $conn = new mysqli($host, $user, $pass, $db);
 
